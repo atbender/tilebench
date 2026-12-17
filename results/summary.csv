@@ -1,0 +1,10 @@
+model,style,boards,solved,loops,boards_with_reversal,swaps,responses,median_seconds,median_solved_seconds,median_input_tokens,median_output_tokens,median_peak_context,solved_min_1,solved_min_2,solved_min_3
+glm,numbered,40,30,3,8,85,91,8.627,8.112,1994.0,64.0,1047.5,16,11,3
+glm,plain,40,9,2,22,134,135,14.677,11.746,4023.0,64.0,1039.5,9,0,0
+glm,chess,40,28,5,10,94,96,9.842,7.622,2033.0,54.0,1056.5,16,9,3
+qwen,numbered,40,15,1,13,94,126,10.125,4.879,3454.0,95.0,906.5,10,5,0
+qwen,plain,40,6,0,13,78,146,10.614,5.105,3454.0,90.0,902.5,5,1,0
+qwen,chess,40,17,0,13,91,127,10.738,6.38,3512.0,117.0,930.0,11,6,0
+deepseek,numbered,40,10,11,22,132,132,27.803,8.339,2994.0,212.0,815.0,8,2,0
+deepseek,plain,40,2,12,20,156,156,34.853,13.872,2994.0,212.0,815.0,2,0,0
+deepseek,chess,40,8,20,30,137,137,31.17,10.199,3081.0,220.0,843.0,7,1,0

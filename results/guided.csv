@@ -1,0 +1,4 @@
+model,solved,correct,seconds,responses,swaps,first_switch_s,input_tokens,output_tokens,peak_context
+GLM-5.3-Flash,True,16,32.082,22,22,1.884,22142,426,1103
+Qwen4-35B-FP8,True,16,41.245,27,26,1.753,23430,1258,1052
+DeepSeek-V4.1-Flash-1214,True,16,118.046,34,34,3.413,25351,1802,816
